@@ -1,0 +1,67 @@
+.article-list-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.article-list-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.article-card {
+  background: #fff;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.article-card:hover {
+  transform: scale(1.03);
+}
+
+.article-card h2 {
+  font-size: 1.5rem;
+  color: #222;
+}
+
+.article-card p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.author-link {
+  color: #0077cc;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.author-link:hover {
+  color: #ff6600;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: white;
+  background: #0077cc;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.read-more:hover {
+  background: #ff6600;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px);}
+  to { opacity: 1; transform: translateY(0);}
+}

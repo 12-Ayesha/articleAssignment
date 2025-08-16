@@ -1,0 +1,20 @@
+.reactions-container {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.reaction-icon {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.reaction-icon:hover {
+  transform: scale(1.2);
+}
+
+.reaction-icon.selected {
+  filter: drop-shadow(0px 0px 6px #0077cc);
+}
